@@ -32,6 +32,10 @@ def build_agent(model_id: str | None = None) -> Any:
     )
 
 
+# Module-level graph exported for `langgraph dev` (langgraph.json points here)
+graph = build_agent()
+
+
 def ask(question: str, history: list[dict] | None = None) -> dict:
     """Run a single user question through the agent.
 
